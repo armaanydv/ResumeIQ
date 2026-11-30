@@ -6,19 +6,19 @@ ResumeIQ is an AI-powered Resume Analyzer that evaluates how well a candidate's 
 
 ---
 
-## 🌟 Key Features
+## Key Features
 
-- 📄 **Multi-Format Ingestion:** High-fidelity parsing of `.pdf` and `.docx` resumes with structured section segmentation (Summary, Skills, Experience, Projects, Education).
-- 🧠 **Retrieval-Augmented Generation (RAG):** Recursive semantic chunking indexed in an in-memory FAISS flat inner-product vector store using Sentence Transformers (`BAAI/bge-small-en-v1.5`).
-- ⚖️ **Deterministic Weighted ATS Scoring:** Strict Python-calculated formula (0–100%) preventing LLM hallucination or arbitrary score drift across 5 core dimensions.
-- ✍️ **Evidence-Grounded Bullet Rewriting:** Rewrites weak experience bullets into high-impact, metrics-driven achievements following Google's X-Y-Z formula using existing resume evidence only.
-- 🎨 **Pure HTML5 + Modern CSS3 Frontend:** 100% framework-free, zero-JavaScript design with pure semantic markup, Jinja2 template rendering, and responsive typography.
-- ⚡ **Stateless & Lightweight:** No database setup, migrations, or local DB management required. Vector embeddings and semantic searches run efficiently in memory per analysis request.
-- 🛡️ **Dual-Mode AI Engine:** Seamlessly transitions between live Google Gemini LLM analysis and an intelligent offline heuristic fallback for development and testing.
+-  **Multi-Format Ingestion:** High-fidelity parsing of `.pdf` and `.docx` resumes with structured section segmentation (Summary, Skills, Experience, Projects, Education).
+-  **Retrieval-Augmented Generation (RAG):** Recursive semantic chunking indexed in an in-memory FAISS flat inner-product vector store using Sentence Transformers (`BAAI/bge-small-en-v1.5`).
+-  **Deterministic Weighted ATS Scoring:** Strict Python-calculated formula (0–100%) preventing LLM hallucination or arbitrary score drift across 5 core dimensions.
+-  **Evidence-Grounded Bullet Rewriting:** Rewrites weak experience bullets into high-impact, metrics-driven achievements following Google's X-Y-Z formula using existing resume evidence only.
+-  **Pure HTML5 + Modern CSS3 Frontend:** 100% framework-free, zero-JavaScript design with pure semantic markup, Jinja2 template rendering, and responsive typography.
+-  **Stateless & Lightweight:** No database setup, migrations, or local DB management required. Vector embeddings and semantic searches run efficiently in memory per analysis request.
+-  **Dual-Mode AI Engine:** Seamlessly transitions between live Google Gemini LLM analysis and an intelligent offline heuristic fallback for development and testing.
 
 ---
 
-## 📐 System Architecture
+## System Architecture
 
 ```mermaid
 flowchart TD
@@ -66,7 +66,7 @@ flowchart TD
 
 ---
 
-## 🧮 Deterministic ATS Scoring Methodology
+## Deterministic ATS Scoring Methodology
 
 ResumeIQ calculates the overall compatibility score using a strict, auditable weighted mathematical model:
 
@@ -81,13 +81,13 @@ $$\text{Overall ATS Score} = \sum (W_i \times S_i)$$
 | **Education & Certifications** | 10% | Alignment with required degrees, certifications, or specialized licenses. |
 
 ### Verdict Thresholds
-- 🟢 **Strong Match:** $\ge 75\%$
-- 🟡 **Moderate Match:** $50\% - 74\%$
-- 🔴 **Needs Optimization:** $< 50\%$
+-  **Strong Match:** $\ge 75\%$
+-  **Moderate Match:** $50\% - 74\%$
+-  **Needs Optimization:** $< 50\%$
 
 ---
 
-## 📁 Clean Project Structure
+##  Clean Project Structure
 
 ```text
 webd/
@@ -132,7 +132,7 @@ webd/
 
 ---
 
-## 🚀 Quickstart Guide
+##  Quickstart Guide
 
 ### 1. Prerequisites
 - Python 3.10+ (tested with Python 3.11, 3.12, 3.13)
@@ -187,7 +187,7 @@ python -m uvicorn backend.app.main:app --host 127.0.0.1 --port 8000 --reload
 
 ---
 
-## 🔌 API Reference
+##  API Reference
 
 ### 1. Analyze Resume (`POST /api/analyze`)
 Uploads a resume file and job description, returning a full JSON analysis.
@@ -254,7 +254,7 @@ Returns real-time status and configuration health.
 
 ---
 
-## 🧪 Testing & Validation
+##  Testing & Validation
 
 The codebase includes comprehensive automated tests covering document parsing, deterministic scoring, RAG vector retrieval, and HTTP API integration.
 
@@ -265,5 +265,5 @@ pytest backend/tests/ -v
 
 ---
 
-## 📄 License
+##  License
 This project is licensed under the MIT License.
